@@ -1,0 +1,89 @@
+/*mde*/
+:root{
+    --color-connection:rgba(27, 154, 192, 1);
+    --color-conection2:rgba(27, 154, 192, 0.8);
+    --font-connection:"comic sans ms", verdana, sans-serif;
+    --font-connection2: "forte",verdana,sans-serif;
+}
+
+@keyframes waves{
+    0%{transform: translatey(0);
+    }
+    50%{transform: translatey(-25px);
+    }
+    100%{transform: translatey(0);}
+}
+
+body{
+    margin:0;
+    padding:0;
+   border: 0;
+    font-family: var(--font-connection);
+    font-size: 12pt;
+}
+
+#app_container{
+
+position: relative;
+width: 30%;
+min-width: 250px;
+margin: 5% auto 0 auto;
+}
+
+#id_logo {
+   color:var(--color-connection);
+text-align: center;
+font-family: var(--font-connection2);
+font-size: 40pt;
+animation: waves 3s ease-in-out infinite;
+}
+
+#id_logo div{
+    color: black;
+    font-size: 12pt;
+    font-style: italic;
+}
+
+fieldset{
+    border: none;
+    border-top: 3px solid var(--color-connection);
+}
+legend{
+    font-size: 14pt;
+    font-weight: 35px;
+    
+}
+
+.field input{
+    width: 100%;
+    height: 30px;
+    border-radius: 30px;
+    border: 3px solid var(--color-connection);
+    padding-left: 10px;
+    font-size: 12pt;
+    margin: 8px 0;
+}
+.field label{
+    position: relative;
+    left: 15px;
+}
+.button input{
+    margin: 2px;
+    padding: 10px 10px;
+    font-weight: bold;
+    color: white;
+    background-color: var(--color-conection2);
+    border-radius: 15px 0px 15px 0px;
+    border: 2px solid var(--color-conection2);
+
+}
+.button input:hover{
+    background-color: var(--color-connection);
+    cursor: pointer;
+    color: black;
+    transition: all 1s ease-in-out;
+}
+.button{
+    text-align: right;
+    
+}

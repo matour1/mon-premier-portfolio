@@ -1,0 +1,69 @@
+section{
+    margin-top: 100px;
+    text-align: center;
+    color: white;
+     
+}
+
+.premier-container{
+    padding: 50px;
+    text-align: left;
+
+
+}
+
+.premier-container h2{
+    font-size: 24px;
+    font-family: 'Calligraphy', cursive,italic;
+    color: #ffd700;
+   
+}
+.premier-container h3{
+    font-size: 32px;
+    font-family: monospace;
+    
+}
+.premier-container p{
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.deuxieme-container button{
+     padding: 10px 20px;
+    background-color:transparent;
+    border: none;
+    cursor: pointer;
+    color: white;
+    text-decoration: underline;
+    text-decoration-color: #ffd700;
+}
+.deuxieme-container{
+    display: flex;
+    justify-self: start;
+    align-items: start;
+    margin-left: 100pt ;
+    margin-bottom: 250pt;
+    padding-bottom: 100pt;
+}
+.container-images-presentation img{
+border-radius: 50%;
+display: flex;
+justify-self: center;
+align-items: center;
+margin: 0 0 100px 150px;
+
+
+}
+  <div class="premier-container">
+              <h2>made with love</h2>
+              <h3>Mie Goreng jawa Telur Ceplok</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, voluptate! <br>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, voluptate! <br>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, voluptate! </p>
+            </div>
+            <div class="container-images-presentation">
+                <img src="images/taro.jpeg" alt="images un plat de taro">
+            </div>
+            <div class="deuxieme-container">
+               <button>Nos Desert</button><button>Nos Apperif</button></section>
+            </div>
