@@ -289,9 +289,77 @@ margin: 10px;
     display: flex;
     justify-content: center;
 }
+.containe-propos span{
+    color: #021bffea;
+      animation: glow 1s infinite alternate, waves 2s ease-in-out infinite;
+     transition: transform 0.2s ease;
+     cursor: pointer; 
+
+}
+
 .fa-rocket{
     font-size: 200px;
     animation: waves 3s ease-in-out infinite;
     color: #08519e;
     margin-right: 100px;
+}
+/* stlisation de la zone faq */
+
+
+.qtn{
+    width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 50px;
+}
+.qtn h2{
+    text-align: center;
+    font-size: 2rem;
+    
+}
+
+details{
+    background-color:var(--border-solid-color);
+    border: 1px solid var(--color-button-h);
+    margin: 10px 0;
+    border-radius: 5px;
+    padding: 10px;
+    transition: var(--background-color-card) 0.3 ease;
+    box-shadow: 3px 3px 5px var(--shadow-color);
+
+
+}
+
+details summary{
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 5px;
+    color: #333;
+
+}
+
+details:hover{
+    background-color: #f1f1f1;
+
+}
+
+/* stylisation des reponse */
+
+details p{
+    font-size: 1rem;
+    color:#555;
+    padding-left: 10px;
+    padding-top: 5px;
+    
+    border-radius: 2px;
+
+}
+
+details p span{
+    color: rgb(11, 37, 11);
+}
+details[open] summary{
+    color: #007bff;
 }
